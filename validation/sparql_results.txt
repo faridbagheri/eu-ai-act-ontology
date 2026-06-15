@@ -1,0 +1,102 @@
+=== article_traceability.rq ===
+Rows: 48
+https://w3id.org/eu-ai-act-onto#CreditScoringSystem | Creditworthiness or credit scoring system | https://w3id.org/eu-ai-act-onto#HighRiskAISystem | Article 6; Annex III
+https://w3id.org/eu-ai-act-onto#CriticalInfrastructureSafetyComponent | Critical infrastructure safety component | https://w3id.org/eu-ai-act-onto#HighRiskAISystem | Article 6; Annex III
+https://w3id.org/eu-ai-act-onto#EducationAdmissionSystem | Education admission system | https://w3id.org/eu-ai-act-onto#HighRiskAISystem | Article 6; Annex III
+https://w3id.org/eu-ai-act-onto#ElectionInfluenceSystem | Election or referendum influence system | https://w3id.org/eu-ai-act-onto#HighRiskAISystem | Article 6; Annex III
+https://w3id.org/eu-ai-act-onto#EmergencyDispatchTriageSystem | Emergency dispatch or triage system | https://w3id.org/eu-ai-act-onto#HighRiskAISystem | Article 6; Annex III
+https://w3id.org/eu-ai-act-onto#EmotionRecognitionSystem | Emotion recognition system | https://w3id.org/eu-ai-act-onto#HighRiskAISystem | Article 6; Annex III
+https://w3id.org/eu-ai-act-onto#JudicialDecisionSupportSystem | Judicial decision support system | https://w3id.org/eu-ai-act-onto#HighRiskAISystem | Article 6; Annex III
+https://w3id.org/eu-ai-act-onto#LawEnforcementVictimRiskAssessmentSystem | Law-enforcement victim risk assessment system | https://w3id.org/eu-ai-act-onto#HighRiskAISystem | Article 6; Annex III
+https://w3id.org/eu-ai-act-onto#MigrationRiskAssessmentSystem | Migration or border risk assessment system | https://w3id.org/eu-ai-act-onto#HighRiskAISystem | Article 6; Annex III
+https://w3id.org/eu-ai-act-onto#PublicBenefitsEligibilitySystem | Public benefits eligibility system | https://w3id.org/eu-ai-act-onto#HighRiskAISystem | Article 6; Annex III
+https://w3id.org/eu-ai-act-onto#RecruitmentSelectionSystem | Recruitment or candidate evaluation system | https://w3id.org/eu-ai-act-onto#HighRiskAISystem | Article 6; Annex III
+https://w3id.org/eu-ai-act-onto#RemoteBiometricIdentificationSystem | Remote biometric identification system | https://w3id.org/eu-ai-act-onto#HighRiskAISystem | Article 6; Annex III
+https://w3id.org/eu-ai-act-onto#WorkPerformanceMonitoringSystem | Worker performance monitoring system | https://w3id.org/eu-ai-act-onto#HighRiskAISystem | Article 6; Annex III
+https://w3id.org/eu-ai-act-onto#JusticeDemocraticProcessesArea | Administration of justice and democratic processes | https://w3id.org/eu-ai-act-onto#HighRiskArea | Annex III
+https://w3id.org/eu-ai-act-onto#BiometricsArea | Biometrics | https://w3id.org/eu-ai-act-onto#HighRiskArea | Annex III
+https://w3id.org/eu-ai-act-onto#CriticalInfrastructureArea | Critical infrastructure | https://w3id.org/eu-ai-act-onto#HighRiskArea | Annex III
+https://w3id.org/eu-ai-act-onto#EducationVocationalTrainingArea | Education and vocational training | https://w3id.org/eu-ai-act-onto#HighRiskArea | Annex III
+https://w3id.org/eu-ai-act-onto#EmploymentWorkersManagementArea | Employment, workers management and access to self-employment | https://w3id.org/eu-ai-act-onto#HighRiskArea | Annex III
+https://w3id.org/eu-ai-act-onto#EssentialServicesArea | Essential private and public services | https://w3id.org/eu-ai-act-onto#HighRiskArea | Annex III
+https://w3id.org/eu-ai-act-onto#LawEnforcementArea | Law enforcement | https://w3id.org/eu-ai-act-onto#HighRiskArea | Annex III
+... 28 more rows
+
+=== deployer_obligations.rq ===
+Rows: 8
+https://w3id.org/eu-ai-act-onto#HumanOversightObligation | Human oversight obligation | Article 14
+https://w3id.org/eu-ai-act-onto#CooperateWithAuthoritiesObligation | Cooperate with competent authorities obligation | Article 26
+https://w3id.org/eu-ai-act-onto#InformNaturalPersonsObligation | Inform natural persons obligation | Article 26
+https://w3id.org/eu-ai-act-onto#DeployerMonitoringObligation | Monitoring operation obligation | Article 26
+https://w3id.org/eu-ai-act-onto#DeployerUseInstructionsObligation | Use according to instructions obligation | Article 26
+https://w3id.org/eu-ai-act-onto#FundamentalRightsImpactAssessmentObligation | Fundamental rights impact assessment obligation | Article 27
+https://w3id.org/eu-ai-act-onto#AILiteracyObligation | AI literacy obligation | Article 4
+https://w3id.org/eu-ai-act-onto#RegistrationObligation | Registration obligation | Article 49
+
+=== high_risk_areas_and_systems.rq ===
+Rows: 13
+Election or referendum influence system | Administration of justice and democratic processes | Article 6; Annex III
+Judicial decision support system | Administration of justice and democratic processes | Article 6; Annex III
+Emotion recognition system | Biometrics | Article 6; Annex III
+Remote biometric identification system | Biometrics | Article 6; Annex III
+Critical infrastructure safety component | Critical infrastructure | Article 6; Annex III
+Education admission system | Education and vocational training | Article 6; Annex III
+Recruitment or candidate evaluation system | Employment, workers management and access to self-employment | Article 6; Annex III
+Worker performance monitoring system | Employment, workers management and access to self-employment | Article 6; Annex III
+Creditworthiness or credit scoring system | Essential private and public services | Article 6; Annex III
+Emergency dispatch or triage system | Essential private and public services | Article 6; Annex III
+Public benefits eligibility system | Essential private and public services | Article 6; Annex III
+Law-enforcement victim risk assessment system | Law enforcement | Article 6; Annex III
+Migration or border risk assessment system | Migration, asylum and border control management | Article 6; Annex III
+
+=== high_risk_system_obligations.rq ===
+Rows: 91
+Creditworthiness or credit scoring system | Data and data governance obligation | Article 10
+Creditworthiness or credit scoring system | Technical documentation obligation | Article 11
+Creditworthiness or credit scoring system | Record-keeping and logging obligation | Article 12
+Creditworthiness or credit scoring system | Transparency and information obligation | Article 13
+Creditworthiness or credit scoring system | Human oversight obligation | Article 14
+Creditworthiness or credit scoring system | Accuracy, robustness and cybersecurity obligation | Article 15
+Creditworthiness or credit scoring system | Risk management obligation | Article 9
+Critical infrastructure safety component | Data and data governance obligation | Article 10
+Critical infrastructure safety component | Technical documentation obligation | Article 11
+Critical infrastructure safety component | Record-keeping and logging obligation | Article 12
+Critical infrastructure safety component | Transparency and information obligation | Article 13
+Critical infrastructure safety component | Human oversight obligation | Article 14
+Critical infrastructure safety component | Accuracy, robustness and cybersecurity obligation | Article 15
+Critical infrastructure safety component | Risk management obligation | Article 9
+Education admission system | Data and data governance obligation | Article 10
+Education admission system | Technical documentation obligation | Article 11
+Education admission system | Record-keeping and logging obligation | Article 12
+Education admission system | Transparency and information obligation | Article 13
+Education admission system | Human oversight obligation | Article 14
+Education admission system | Accuracy, robustness and cybersecurity obligation | Article 15
+... 71 more rows
+
+=== prohibited_practices.rq ===
+Rows: 8
+https://w3id.org/eu-ai-act-onto#ProtectedCharacteristicBiometricCategorisation | Biometric categorisation of protected characteristics | Article 5
+https://w3id.org/eu-ai-act-onto#EmotionRecognitionWorkplaceEducation | Emotion recognition in workplace or education | Article 5
+https://w3id.org/eu-ai-act-onto#ExploitationOfVulnerabilities | Exploitation of vulnerabilities | Article 5
+https://w3id.org/eu-ai-act-onto#HarmfulManipulationDeception | Harmful AI-based manipulation or deception | Article 5
+https://w3id.org/eu-ai-act-onto#IndividualCriminalRiskPrediction | Individual criminal offence risk assessment or prediction | Article 5
+https://w3id.org/eu-ai-act-onto#RealTimeRemoteBiometricIdentificationLawEnforcement | Real-time remote biometric identification for law enforcement | Article 5
+https://w3id.org/eu-ai-act-onto#SocialScoring | Social scoring | Article 5
+https://w3id.org/eu-ai-act-onto#FacialRecognitionDatabaseScraping | Untargeted facial-recognition database scraping | Article 5
+
+=== provider_obligations.rq ===
+Rows: 14
+https://w3id.org/eu-ai-act-onto#DataGovernanceObligation | Data and data governance obligation | Article 10
+https://w3id.org/eu-ai-act-onto#TechnicalDocumentationObligation | Technical documentation obligation | Article 11
+https://w3id.org/eu-ai-act-onto#LoggingRecordKeepingObligation | Record-keeping and logging obligation | Article 12
+https://w3id.org/eu-ai-act-onto#TransparencyInformationObligation | Transparency and information obligation | Article 13
+https://w3id.org/eu-ai-act-onto#HumanOversightObligation | Human oversight obligation | Article 14
+https://w3id.org/eu-ai-act-onto#AccuracyRobustnessCybersecurityObligation | Accuracy, robustness and cybersecurity obligation | Article 15
+https://w3id.org/eu-ai-act-onto#ProviderHighRiskComplianceObligation | Provider high-risk compliance obligation | Article 16
+https://w3id.org/eu-ai-act-onto#QualityManagementObligation | Quality management system obligation | Article 17
+https://w3id.org/eu-ai-act-onto#DocumentationKeepingObligation | Documentation keeping obligation | Article 18
+https://w3id.org/eu-ai-act-onto#AILiteracyObligation | AI literacy obligation | Article 4
+https://w3id.org/eu-ai-act-onto#RegistrationObligation | Registration obligation | Article 49
+https://w3id.org/eu-ai-act-onto#PostMarketMonitoringObligation | Post-market monitoring obligation | Article 72
+https://w3id.org/eu-ai-act-onto#SeriousIncidentReportingObligation | Serious incident reporting obligation | Article 73
+https://w3id.org/eu-ai-act-onto#RiskManagementObligation | Risk management obligation | Article 9

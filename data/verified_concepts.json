@@ -1,0 +1,450 @@
+[
+  {
+    "id": "UnacceptableRisk",
+    "label": "Unacceptable risk",
+    "type": "RiskCategory",
+    "article_reference": "Article 5",
+    "description": "AI practices that are banned because they create a clear threat to safety, livelihoods, or rights.",
+    "source": "Commission/EUR-Lex"
+  },
+  {
+    "id": "HighRisk",
+    "label": "High risk",
+    "type": "RiskCategory",
+    "article_reference": "Article 6; Annex III",
+    "description": "AI systems allowed only under strict requirements and obligations.",
+    "source": "Commission/EUR-Lex"
+  },
+  {
+    "id": "LimitedRisk",
+    "label": "Limited risk",
+    "type": "RiskCategory",
+    "article_reference": "Article 50",
+    "description": "AI systems subject mainly to transparency requirements.",
+    "source": "Commission/EUR-Lex"
+  },
+  {
+    "id": "MinimalOrNoRisk",
+    "label": "Minimal or no risk",
+    "type": "RiskCategory",
+    "article_reference": "European Commission risk-based approach",
+    "description": "AI systems for which the Act does not introduce specific rules in this proof-of-concept scope.",
+    "source": "Commission/EUR-Lex"
+  },
+  {
+    "id": "HarmfulManipulationDeception",
+    "label": "Harmful AI-based manipulation or deception",
+    "type": "ProhibitedPractice",
+    "article_reference": "Article 5",
+    "description": "AI-based manipulation or deception that causes or is likely to cause significant harm.",
+    "source": "EUR-Lex Article 5 / Commission summary"
+  },
+  {
+    "id": "ExploitationOfVulnerabilities",
+    "label": "Exploitation of vulnerabilities",
+    "type": "ProhibitedPractice",
+    "article_reference": "Article 5",
+    "description": "AI use exploiting vulnerabilities due to age, disability, or social/economic situation.",
+    "source": "EUR-Lex Article 5 / Commission summary"
+  },
+  {
+    "id": "SocialScoring",
+    "label": "Social scoring",
+    "type": "ProhibitedPractice",
+    "article_reference": "Article 5",
+    "description": "AI-based social scoring leading to detrimental or unfavourable treatment.",
+    "source": "EUR-Lex Article 5 / Commission summary"
+  },
+  {
+    "id": "IndividualCriminalRiskPrediction",
+    "label": "Individual criminal offence risk assessment or prediction",
+    "type": "ProhibitedPractice",
+    "article_reference": "Article 5",
+    "description": "AI assessment or prediction of risk of a natural person committing a criminal offence, subject to Article 5 scope.",
+    "source": "EUR-Lex Article 5 / Commission summary"
+  },
+  {
+    "id": "FacialRecognitionDatabaseScraping",
+    "label": "Untargeted facial-recognition database scraping",
+    "type": "ProhibitedPractice",
+    "article_reference": "Article 5",
+    "description": "Untargeted scraping of facial images from the internet or CCTV to create or expand facial-recognition databases.",
+    "source": "EUR-Lex Article 5 / Commission summary"
+  },
+  {
+    "id": "EmotionRecognitionWorkplaceEducation",
+    "label": "Emotion recognition in workplace or education",
+    "type": "ProhibitedPractice",
+    "article_reference": "Article 5",
+    "description": "Emotion recognition in workplaces and education institutions, subject to Article 5 scope.",
+    "source": "EUR-Lex Article 5 / Commission summary"
+  },
+  {
+    "id": "ProtectedCharacteristicBiometricCategorisation",
+    "label": "Biometric categorisation of protected characteristics",
+    "type": "ProhibitedPractice",
+    "article_reference": "Article 5",
+    "description": "Biometric categorisation to deduce or infer sensitive or protected characteristics.",
+    "source": "EUR-Lex Article 5 / Commission summary"
+  },
+  {
+    "id": "RealTimeRemoteBiometricIdentificationLawEnforcement",
+    "label": "Real-time remote biometric identification for law enforcement",
+    "type": "ProhibitedPractice",
+    "article_reference": "Article 5",
+    "description": "Real-time remote biometric identification in publicly accessible spaces for law enforcement, subject to exceptions.",
+    "source": "EUR-Lex Article 5 / Commission summary"
+  },
+  {
+    "id": "BiometricsArea",
+    "label": "Biometrics",
+    "type": "HighRiskArea",
+    "article_reference": "Article 6; Annex III",
+    "description": "Annex III area covering remote biometric identification, biometric categorisation, and emotion recognition.",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "CriticalInfrastructureArea",
+    "label": "Critical infrastructure",
+    "type": "HighRiskArea",
+    "article_reference": "Article 6; Annex III",
+    "description": "Annex III area covering safety components in critical digital infrastructure, road traffic, water, gas, heating, or electricity.",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "EducationVocationalTrainingArea",
+    "label": "Education and vocational training",
+    "type": "HighRiskArea",
+    "article_reference": "Article 6; Annex III",
+    "description": "Annex III area covering access/admission, evaluation of learning outcomes, educational level assessment, and test monitoring.",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "EmploymentWorkersManagementArea",
+    "label": "Employment, workers management and access to self-employment",
+    "type": "HighRiskArea",
+    "article_reference": "Article 6; Annex III",
+    "description": "Annex III area covering recruitment, selection, work-related decisions, allocation of tasks, and performance monitoring.",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "EssentialServicesArea",
+    "label": "Essential private and public services",
+    "type": "HighRiskArea",
+    "article_reference": "Article 6; Annex III",
+    "description": "Annex III area covering public benefits, creditworthiness, life/health insurance, emergency dispatch, and triage.",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "LawEnforcementArea",
+    "label": "Law enforcement",
+    "type": "HighRiskArea",
+    "article_reference": "Article 6; Annex III",
+    "description": "Annex III area covering specified law-enforcement AI uses where permitted by law.",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "MigrationAsylumBorderControlArea",
+    "label": "Migration, asylum and border control management",
+    "type": "HighRiskArea",
+    "article_reference": "Article 6; Annex III",
+    "description": "Annex III area covering risk assessment, asylum/visa/residence assistance, and detection or identification in border contexts.",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "JusticeDemocraticProcessesArea",
+    "label": "Administration of justice and democratic processes",
+    "type": "HighRiskArea",
+    "article_reference": "Article 6; Annex III",
+    "description": "Annex III area covering judicial assistance and influencing elections or referenda.",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "RemoteBiometricIdentificationSystem",
+    "label": "Remote biometric identification system",
+    "type": "HighRiskAISystem",
+    "article_reference": "Article 6; Annex III",
+    "description": "High-risk AI system in Annex III point 1(a).",
+    "area": "BiometricsArea",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "EmotionRecognitionSystem",
+    "label": "Emotion recognition system",
+    "type": "HighRiskAISystem",
+    "article_reference": "Article 6; Annex III",
+    "description": "High-risk AI system in Annex III point 1(c), where permitted by law.",
+    "area": "BiometricsArea",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "CriticalInfrastructureSafetyComponent",
+    "label": "Critical infrastructure safety component",
+    "type": "HighRiskAISystem",
+    "article_reference": "Article 6; Annex III",
+    "description": "AI system used as a safety component in critical infrastructure.",
+    "area": "CriticalInfrastructureArea",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "EducationAdmissionSystem",
+    "label": "Education admission system",
+    "type": "HighRiskAISystem",
+    "article_reference": "Article 6; Annex III",
+    "description": "AI system for determining access or admission to education or vocational training.",
+    "area": "EducationVocationalTrainingArea",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "RecruitmentSelectionSystem",
+    "label": "Recruitment or candidate evaluation system",
+    "type": "HighRiskAISystem",
+    "article_reference": "Article 6; Annex III",
+    "description": "AI system for job advertising, application filtering, or candidate evaluation.",
+    "area": "EmploymentWorkersManagementArea",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "WorkPerformanceMonitoringSystem",
+    "label": "Worker performance monitoring system",
+    "type": "HighRiskAISystem",
+    "article_reference": "Article 6; Annex III",
+    "description": "AI system for monitoring or evaluating workers performance and behaviour.",
+    "area": "EmploymentWorkersManagementArea",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "PublicBenefitsEligibilitySystem",
+    "label": "Public benefits eligibility system",
+    "type": "HighRiskAISystem",
+    "article_reference": "Article 6; Annex III",
+    "description": "AI system used by or for public authorities to evaluate eligibility for essential public benefits or services.",
+    "area": "EssentialServicesArea",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "CreditScoringSystem",
+    "label": "Creditworthiness or credit scoring system",
+    "type": "HighRiskAISystem",
+    "article_reference": "Article 6; Annex III",
+    "description": "AI system used to evaluate creditworthiness or establish a credit score, except fraud detection.",
+    "area": "EssentialServicesArea",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "EmergencyDispatchTriageSystem",
+    "label": "Emergency dispatch or triage system",
+    "type": "HighRiskAISystem",
+    "article_reference": "Article 6; Annex III",
+    "description": "AI system for emergency call classification, dispatch priority, or healthcare triage.",
+    "area": "EssentialServicesArea",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "LawEnforcementVictimRiskAssessmentSystem",
+    "label": "Law-enforcement victim risk assessment system",
+    "type": "HighRiskAISystem",
+    "article_reference": "Article 6; Annex III",
+    "description": "AI system used to assess risk of a person becoming a victim of criminal offences.",
+    "area": "LawEnforcementArea",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "MigrationRiskAssessmentSystem",
+    "label": "Migration or border risk assessment system",
+    "type": "HighRiskAISystem",
+    "article_reference": "Article 6; Annex III",
+    "description": "AI system used to assess security, irregular migration, or health risk in migration or border contexts.",
+    "area": "MigrationAsylumBorderControlArea",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "JudicialDecisionSupportSystem",
+    "label": "Judicial decision support system",
+    "type": "HighRiskAISystem",
+    "article_reference": "Article 6; Annex III",
+    "description": "AI system assisting judicial authorities in researching, interpreting, or applying facts and law.",
+    "area": "JusticeDemocraticProcessesArea",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "ElectionInfluenceSystem",
+    "label": "Election or referendum influence system",
+    "type": "HighRiskAISystem",
+    "article_reference": "Article 6; Annex III",
+    "description": "AI system intended to influence voting behaviour or electoral/referendum outcomes.",
+    "area": "JusticeDemocraticProcessesArea",
+    "source": "EUR-Lex Annex III"
+  },
+  {
+    "id": "AILiteracyObligation",
+    "label": "AI literacy obligation",
+    "type": "Obligation",
+    "article_reference": "Article 4",
+    "actors": "ProviderRole;DeployerRole",
+    "description": "Actors should take measures to ensure sufficient AI literacy among relevant staff and persons dealing with AI systems.",
+    "source": "EUR-Lex"
+  },
+  {
+    "id": "RiskManagementObligation",
+    "label": "Risk management obligation",
+    "type": "Obligation",
+    "article_reference": "Article 9",
+    "actors": "ProviderRole",
+    "description": "A risk management system must be established, implemented, documented, maintained, and updated for high-risk AI systems.",
+    "source": "EUR-Lex"
+  },
+  {
+    "id": "DataGovernanceObligation",
+    "label": "Data and data governance obligation",
+    "type": "Obligation",
+    "article_reference": "Article 10",
+    "actors": "ProviderRole",
+    "description": "Training, validation, and testing datasets for high-risk systems must meet quality and governance criteria.",
+    "source": "EUR-Lex"
+  },
+  {
+    "id": "TechnicalDocumentationObligation",
+    "label": "Technical documentation obligation",
+    "type": "Obligation",
+    "article_reference": "Article 11",
+    "actors": "ProviderRole",
+    "description": "Technical documentation must be drawn up before a high-risk system is placed on the market or put into service and kept up to date.",
+    "source": "EUR-Lex"
+  },
+  {
+    "id": "LoggingRecordKeepingObligation",
+    "label": "Record-keeping and logging obligation",
+    "type": "Obligation",
+    "article_reference": "Article 12",
+    "actors": "ProviderRole",
+    "description": "High-risk AI systems must technically allow automatic recording of events/logs over the lifetime of the system.",
+    "source": "EUR-Lex"
+  },
+  {
+    "id": "TransparencyInformationObligation",
+    "label": "Transparency and information obligation",
+    "type": "Obligation",
+    "article_reference": "Article 13",
+    "actors": "ProviderRole",
+    "description": "High-risk AI systems must be sufficiently transparent and accompanied by clear instructions for use for deployers.",
+    "source": "EUR-Lex"
+  },
+  {
+    "id": "HumanOversightObligation",
+    "label": "Human oversight obligation",
+    "type": "Obligation",
+    "article_reference": "Article 14",
+    "actors": "ProviderRole;DeployerRole",
+    "description": "High-risk AI systems must be designed and used so they can be effectively overseen by natural persons.",
+    "source": "EUR-Lex"
+  },
+  {
+    "id": "AccuracyRobustnessCybersecurityObligation",
+    "label": "Accuracy, robustness and cybersecurity obligation",
+    "type": "Obligation",
+    "article_reference": "Article 15",
+    "actors": "ProviderRole",
+    "description": "High-risk AI systems must achieve appropriate accuracy, robustness, and cybersecurity throughout their lifecycle.",
+    "source": "EUR-Lex"
+  },
+  {
+    "id": "ProviderHighRiskComplianceObligation",
+    "label": "Provider high-risk compliance obligation",
+    "type": "Obligation",
+    "article_reference": "Article 16",
+    "actors": "ProviderRole",
+    "description": "Providers of high-risk AI systems must ensure compliance with requirements and related provider obligations.",
+    "source": "EUR-Lex"
+  },
+  {
+    "id": "QualityManagementObligation",
+    "label": "Quality management system obligation",
+    "type": "Obligation",
+    "article_reference": "Article 17",
+    "actors": "ProviderRole",
+    "description": "Providers must put a quality management system in place for high-risk AI systems.",
+    "source": "EUR-Lex"
+  },
+  {
+    "id": "DocumentationKeepingObligation",
+    "label": "Documentation keeping obligation",
+    "type": "Obligation",
+    "article_reference": "Article 18",
+    "actors": "ProviderRole",
+    "description": "Providers must keep required documentation for high-risk AI systems.",
+    "source": "EUR-Lex"
+  },
+  {
+    "id": "DeployerUseInstructionsObligation",
+    "label": "Use according to instructions obligation",
+    "type": "Obligation",
+    "article_reference": "Article 26",
+    "actors": "DeployerRole",
+    "description": "Deployers must use high-risk AI systems in accordance with instructions for use.",
+    "source": "EUR-Lex"
+  },
+  {
+    "id": "DeployerMonitoringObligation",
+    "label": "Monitoring operation obligation",
+    "type": "Obligation",
+    "article_reference": "Article 26",
+    "actors": "DeployerRole",
+    "description": "Deployers must monitor the operation of high-risk AI systems on the basis of instructions for use.",
+    "source": "EUR-Lex"
+  },
+  {
+    "id": "InformNaturalPersonsObligation",
+    "label": "Inform natural persons obligation",
+    "type": "Obligation",
+    "article_reference": "Article 26",
+    "actors": "DeployerRole",
+    "description": "Deployers of certain Annex III high-risk systems that make or assist decisions about natural persons must inform them that they are subject to the use of the system.",
+    "source": "EUR-Lex"
+  },
+  {
+    "id": "CooperateWithAuthoritiesObligation",
+    "label": "Cooperate with competent authorities obligation",
+    "type": "Obligation",
+    "article_reference": "Article 26",
+    "actors": "DeployerRole",
+    "description": "Deployers must cooperate with relevant competent authorities in actions related to high-risk AI systems.",
+    "source": "EUR-Lex"
+  },
+  {
+    "id": "FundamentalRightsImpactAssessmentObligation",
+    "label": "Fundamental rights impact assessment obligation",
+    "type": "Obligation",
+    "article_reference": "Article 27",
+    "actors": "DeployerRole",
+    "description": "Certain deployers must assess the impact of high-risk AI system use on fundamental rights before deployment.",
+    "source": "EUR-Lex"
+  },
+  {
+    "id": "RegistrationObligation",
+    "label": "Registration obligation",
+    "type": "Obligation",
+    "article_reference": "Article 49",
+    "actors": "ProviderRole;DeployerRole",
+    "description": "Certain high-risk AI systems and uses must be registered in the EU database.",
+    "source": "EUR-Lex"
+  },
+  {
+    "id": "PostMarketMonitoringObligation",
+    "label": "Post-market monitoring obligation",
+    "type": "Obligation",
+    "article_reference": "Article 72",
+    "actors": "ProviderRole",
+    "description": "Providers must set up and maintain post-market monitoring for high-risk AI systems.",
+    "source": "EUR-Lex"
+  },
+  {
+    "id": "SeriousIncidentReportingObligation",
+    "label": "Serious incident reporting obligation",
+    "type": "Obligation",
+    "article_reference": "Article 73",
+    "actors": "ProviderRole",
+    "description": "Providers must report serious incidents according to the Act.",
+    "source": "EUR-Lex"
+  }
+]

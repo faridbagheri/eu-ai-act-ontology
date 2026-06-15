@@ -1,0 +1,10 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix euaia: <https://w3id.org/eu-ai-act-onto#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+euaia:TraceableConceptShape
+    a sh:NodeShape ;
+    sh:targetClass euaia:Obligation, euaia:ProhibitedPractice, euaia:HighRiskAISystem ;
+    sh:property [ sh:path rdfs:label ; sh:minCount 1 ] ;
+    sh:property [ sh:path rdfs:comment ; sh:minCount 1 ] ;
+    sh:property [ sh:path euaia:articleReference ; sh:minCount 1 ] .

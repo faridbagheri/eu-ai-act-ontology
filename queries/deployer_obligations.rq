@@ -1,0 +1,11 @@
+PREFIX euaia: <https://w3id.org/eu-ai-act-onto#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?obligation ?label ?article
+WHERE {
+  ?obligation a euaia:Obligation ;
+              euaia:imposedOnActor euaia:DeployerRole ;
+              rdfs:label ?label ;
+              euaia:articleReference ?article .
+}
+ORDER BY ?article ?label

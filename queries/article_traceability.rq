@@ -1,0 +1,11 @@
+PREFIX euaia: <https://w3id.org/eu-ai-act-onto#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?concept ?label ?type ?article
+WHERE {
+  VALUES ?type { euaia:Obligation euaia:ProhibitedPractice euaia:HighRiskAISystem euaia:HighRiskArea }
+  ?concept a ?type ;
+           rdfs:label ?label ;
+           euaia:articleReference ?article .
+}
+ORDER BY ?type ?article ?label

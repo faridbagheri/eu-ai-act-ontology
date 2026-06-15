@@ -1,0 +1,10 @@
+PREFIX euaia: <https://w3id.org/eu-ai-act-onto#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?practice ?label ?article
+WHERE {
+  ?practice a euaia:ProhibitedPractice ;
+            rdfs:label ?label ;
+            euaia:articleReference ?article .
+}
+ORDER BY ?label

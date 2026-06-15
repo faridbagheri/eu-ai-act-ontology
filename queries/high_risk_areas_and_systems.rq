@@ -1,0 +1,12 @@
+PREFIX euaia: <https://w3id.org/eu-ai-act-onto#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?systemLabel ?areaLabel ?article
+WHERE {
+  ?system a euaia:HighRiskAISystem ;
+          rdfs:label ?systemLabel ;
+          euaia:hasHighRiskArea ?area ;
+          euaia:articleReference ?article .
+  ?area rdfs:label ?areaLabel .
+}
+ORDER BY ?areaLabel ?systemLabel

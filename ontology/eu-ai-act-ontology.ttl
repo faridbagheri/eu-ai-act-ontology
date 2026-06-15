@@ -1,0 +1,1088 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix euaia: <https://w3id.org/eu-ai-act-onto#> .
+@prefix odrl: <http://www.w3.org/ns/odrl/2/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+euaia: a owl:Ontology ;
+    dcterms:created "2026-06-14"^^xsd:date ;
+    dcterms:creator "Farid Bagheri" ;
+    dcterms:description "A proof-of-concept ontology modelling risk categories, prohibited practices, high-risk systems, actors, and major obligations of Regulation (EU) 2024/1689."@en ;
+    dcterms:source <https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai>,
+        <https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng> ;
+    dcterms:title "EUAIAct-Onto: Lightweight ontology for the EU AI Act"@en ;
+    owl:versionInfo "0.1.0 proof-of-concept" ;
+    euaia:hasValidationEvidence euaia:RDFSyntaxValidation .
+
+euaia:AILiteracyObligation a odrl:Duty,
+        euaia:Obligation ;
+    rdfs:label "AI literacy obligation"@en ;
+    rdfs:comment "Actors should take measures to ensure sufficient AI literacy among relevant staff and persons dealing with AI systems."@en ;
+    euaia:articleReference "Article 4" ;
+    euaia:imposedOnActor euaia:DeployerRole,
+        euaia:ProviderRole ;
+    euaia:refersToArticle euaia:Article4 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:AIOfficeRole a euaia:AIOffice ;
+    rdfs:label "AI Office"@en ;
+    rdfs:comment "European Commission function supporting AI Act implementation and governance."@en ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:AnnexIV a euaia:Annex ;
+    rdfs:label "Annex IV"@en ;
+    rdfs:comment "Technical documentation referred to in Article 11(1)."@en ;
+    euaia:articleReference "Annex IV" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article1 a euaia:Article ;
+    rdfs:label "Article 1"@en ;
+    rdfs:comment "Subject matter and scope of the Regulation."@en ;
+    euaia:articleReference "Article 1" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article3 a euaia:Article ;
+    rdfs:label "Article 3"@en ;
+    rdfs:comment "Definitions used in the AI Act."@en ;
+    euaia:articleReference "Article 3" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article7 a euaia:Article ;
+    rdfs:label "Article 7"@en ;
+    rdfs:comment "Amendments to Annex III."@en ;
+    euaia:articleReference "Article 7" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article8 a euaia:Article ;
+    rdfs:label "Article 8"@en ;
+    rdfs:comment "Compliance with high-risk AI system requirements."@en ;
+    euaia:articleReference "Article 8" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:AuthorisedRepresentativeRole a euaia:AuthorisedRepresentative ;
+    rdfs:label "Authorised representative"@en ;
+    rdfs:comment "Authorised representative role in the AI Act."@en ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:CQ1 a euaia:CompetencyQuestion ;
+    rdfs:label "CQ1"@en ;
+    rdfs:comment "Which AI practices are prohibited under Article 5?"@en .
+
+euaia:CQ2 a euaia:CompetencyQuestion ;
+    rdfs:label "CQ2"@en ;
+    rdfs:comment "Which obligations apply to providers of high-risk AI systems?"@en .
+
+euaia:CQ3 a euaia:CompetencyQuestion ;
+    rdfs:label "CQ3"@en ;
+    rdfs:comment "Which obligations apply to deployers of high-risk AI systems?"@en .
+
+euaia:CQ4 a euaia:CompetencyQuestion ;
+    rdfs:label "CQ4"@en ;
+    rdfs:comment "Which high-risk areas and example systems are represented from Annex III?"@en .
+
+euaia:CQ5 a euaia:CompetencyQuestion ;
+    rdfs:label "CQ5"@en ;
+    rdfs:comment "Which article or annex supports each modelled obligation, prohibited practice, or high-risk system?"@en .
+
+euaia:CooperateWithAuthoritiesObligation a odrl:Duty,
+        euaia:Obligation ;
+    rdfs:label "Cooperate with competent authorities obligation"@en ;
+    rdfs:comment "Deployers must cooperate with relevant competent authorities in actions related to high-risk AI systems."@en ;
+    euaia:articleReference "Article 26" ;
+    euaia:imposedOnActor euaia:DeployerRole ;
+    euaia:refersToArticle euaia:Article26 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:CreditScoringSystem a euaia:HighRiskAISystem ;
+    rdfs:label "Creditworthiness or credit scoring system"@en ;
+    rdfs:comment "AI system used to evaluate creditworthiness or establish a credit score, except fraud detection."@en ;
+    euaia:articleReference "Article 6; Annex III" ;
+    euaia:hasHighRiskArea euaia:EssentialServicesArea ;
+    euaia:hasRiskCategory euaia:HighRisk ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:subjectToObligation euaia:AccuracyRobustnessCybersecurityObligation,
+        euaia:DataGovernanceObligation,
+        euaia:HumanOversightObligation,
+        euaia:LoggingRecordKeepingObligation,
+        euaia:RiskManagementObligation,
+        euaia:TechnicalDocumentationObligation,
+        euaia:TransparencyInformationObligation ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:CriticalInfrastructureSafetyComponent a euaia:HighRiskAISystem ;
+    rdfs:label "Critical infrastructure safety component"@en ;
+    rdfs:comment "AI system used as a safety component in critical infrastructure."@en ;
+    euaia:articleReference "Article 6; Annex III" ;
+    euaia:hasHighRiskArea euaia:CriticalInfrastructureArea ;
+    euaia:hasRiskCategory euaia:HighRisk ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:subjectToObligation euaia:AccuracyRobustnessCybersecurityObligation,
+        euaia:DataGovernanceObligation,
+        euaia:HumanOversightObligation,
+        euaia:LoggingRecordKeepingObligation,
+        euaia:RiskManagementObligation,
+        euaia:TechnicalDocumentationObligation,
+        euaia:TransparencyInformationObligation ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:DeployerMonitoringObligation a odrl:Duty,
+        euaia:Obligation ;
+    rdfs:label "Monitoring operation obligation"@en ;
+    rdfs:comment "Deployers must monitor the operation of high-risk AI systems on the basis of instructions for use."@en ;
+    euaia:articleReference "Article 26" ;
+    euaia:imposedOnActor euaia:DeployerRole ;
+    euaia:refersToArticle euaia:Article26 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:DeployerUseInstructionsObligation a odrl:Duty,
+        euaia:Obligation ;
+    rdfs:label "Use according to instructions obligation"@en ;
+    rdfs:comment "Deployers must use high-risk AI systems in accordance with instructions for use."@en ;
+    euaia:articleReference "Article 26" ;
+    euaia:imposedOnActor euaia:DeployerRole ;
+    euaia:refersToArticle euaia:Article26 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:DistributorRole a euaia:Distributor ;
+    rdfs:label "Distributor"@en ;
+    rdfs:comment "Distributor role in the AI Act."@en ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:DocumentationKeepingObligation a odrl:Duty,
+        euaia:Obligation ;
+    rdfs:label "Documentation keeping obligation"@en ;
+    rdfs:comment "Providers must keep required documentation for high-risk AI systems."@en ;
+    euaia:articleReference "Article 18" ;
+    euaia:imposedOnActor euaia:ProviderRole ;
+    euaia:refersToArticle euaia:Article18 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:EducationAdmissionSystem a euaia:HighRiskAISystem ;
+    rdfs:label "Education admission system"@en ;
+    rdfs:comment "AI system for determining access or admission to education or vocational training."@en ;
+    euaia:articleReference "Article 6; Annex III" ;
+    euaia:hasHighRiskArea euaia:EducationVocationalTrainingArea ;
+    euaia:hasRiskCategory euaia:HighRisk ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:subjectToObligation euaia:AccuracyRobustnessCybersecurityObligation,
+        euaia:DataGovernanceObligation,
+        euaia:HumanOversightObligation,
+        euaia:LoggingRecordKeepingObligation,
+        euaia:RiskManagementObligation,
+        euaia:TechnicalDocumentationObligation,
+        euaia:TransparencyInformationObligation ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:ElectionInfluenceSystem a euaia:HighRiskAISystem ;
+    rdfs:label "Election or referendum influence system"@en ;
+    rdfs:comment "AI system intended to influence voting behaviour or electoral/referendum outcomes."@en ;
+    euaia:articleReference "Article 6; Annex III" ;
+    euaia:hasHighRiskArea euaia:JusticeDemocraticProcessesArea ;
+    euaia:hasRiskCategory euaia:HighRisk ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:subjectToObligation euaia:AccuracyRobustnessCybersecurityObligation,
+        euaia:DataGovernanceObligation,
+        euaia:HumanOversightObligation,
+        euaia:LoggingRecordKeepingObligation,
+        euaia:RiskManagementObligation,
+        euaia:TechnicalDocumentationObligation,
+        euaia:TransparencyInformationObligation ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:EmergencyDispatchTriageSystem a euaia:HighRiskAISystem ;
+    rdfs:label "Emergency dispatch or triage system"@en ;
+    rdfs:comment "AI system for emergency call classification, dispatch priority, or healthcare triage."@en ;
+    euaia:articleReference "Article 6; Annex III" ;
+    euaia:hasHighRiskArea euaia:EssentialServicesArea ;
+    euaia:hasRiskCategory euaia:HighRisk ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:subjectToObligation euaia:AccuracyRobustnessCybersecurityObligation,
+        euaia:DataGovernanceObligation,
+        euaia:HumanOversightObligation,
+        euaia:LoggingRecordKeepingObligation,
+        euaia:RiskManagementObligation,
+        euaia:TechnicalDocumentationObligation,
+        euaia:TransparencyInformationObligation ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:EmotionRecognitionSystem a euaia:HighRiskAISystem ;
+    rdfs:label "Emotion recognition system"@en ;
+    rdfs:comment "High-risk AI system in Annex III point 1(c), where permitted by law."@en ;
+    euaia:articleReference "Article 6; Annex III" ;
+    euaia:hasHighRiskArea euaia:BiometricsArea ;
+    euaia:hasRiskCategory euaia:HighRisk ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:subjectToObligation euaia:AccuracyRobustnessCybersecurityObligation,
+        euaia:DataGovernanceObligation,
+        euaia:HumanOversightObligation,
+        euaia:LoggingRecordKeepingObligation,
+        euaia:RiskManagementObligation,
+        euaia:TechnicalDocumentationObligation,
+        euaia:TransparencyInformationObligation ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:EmotionRecognitionWorkplaceEducation a skos:Concept,
+        euaia:ProhibitedPractice ;
+    rdfs:label "Emotion recognition in workplace or education"@en ;
+    rdfs:comment "Emotion recognition in workplaces and education institutions, subject to Article 5 scope."@en ;
+    skos:prefLabel "Emotion recognition in workplace or education"@en ;
+    euaia:articleReference "Article 5" ;
+    euaia:hasRiskCategory euaia:UnacceptableRisk ;
+    euaia:prohibitedBy euaia:Article5 ;
+    euaia:refersToArticle euaia:Article5 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:EuropeanAIBoardRole a euaia:EuropeanAIBoard ;
+    rdfs:label "European Artificial Intelligence Board"@en ;
+    rdfs:comment "Board supporting consistent application of the Regulation."@en ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:ExploitationOfVulnerabilities a skos:Concept,
+        euaia:ProhibitedPractice ;
+    rdfs:label "Exploitation of vulnerabilities"@en ;
+    rdfs:comment "AI use exploiting vulnerabilities due to age, disability, or social/economic situation."@en ;
+    skos:prefLabel "Exploitation of vulnerabilities"@en ;
+    euaia:articleReference "Article 5" ;
+    euaia:hasRiskCategory euaia:UnacceptableRisk ;
+    euaia:prohibitedBy euaia:Article5 ;
+    euaia:refersToArticle euaia:Article5 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:FacialRecognitionDatabaseScraping a skos:Concept,
+        euaia:ProhibitedPractice ;
+    rdfs:label "Untargeted facial-recognition database scraping"@en ;
+    rdfs:comment "Untargeted scraping of facial images from the internet or CCTV to create or expand facial-recognition databases."@en ;
+    skos:prefLabel "Untargeted facial-recognition database scraping"@en ;
+    euaia:articleReference "Article 5" ;
+    euaia:hasRiskCategory euaia:UnacceptableRisk ;
+    euaia:prohibitedBy euaia:Article5 ;
+    euaia:refersToArticle euaia:Article5 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:FundamentalRightsImpactAssessmentObligation a odrl:Duty,
+        euaia:Obligation ;
+    rdfs:label "Fundamental rights impact assessment obligation"@en ;
+    rdfs:comment "Certain deployers must assess the impact of high-risk AI system use on fundamental rights before deployment."@en ;
+    euaia:articleReference "Article 27" ;
+    euaia:imposedOnActor euaia:DeployerRole ;
+    euaia:modelScopeNote "Modelled as a deployer obligation only for the subset of deployers and high-risk systems listed in Article 27." ;
+    euaia:refersToArticle euaia:Article27 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:GeneralPurposeAIModel a owl:Class ;
+    rdfs:label "General-purpose AI model"@en ;
+    rdfs:comment "A general-purpose AI model; included as a placeholder for future extension."@en ;
+    rdfs:subClassOf euaia:AISystem .
+
+euaia:HarmfulManipulationDeception a skos:Concept,
+        euaia:ProhibitedPractice ;
+    rdfs:label "Harmful AI-based manipulation or deception"@en ;
+    rdfs:comment "AI-based manipulation or deception that causes or is likely to cause significant harm."@en ;
+    skos:prefLabel "Harmful AI-based manipulation or deception"@en ;
+    euaia:articleReference "Article 5" ;
+    euaia:hasRiskCategory euaia:UnacceptableRisk ;
+    euaia:prohibitedBy euaia:Article5 ;
+    euaia:refersToArticle euaia:Article5 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:ImporterRole a euaia:Importer ;
+    rdfs:label "Importer"@en ;
+    rdfs:comment "Importer role in the AI Act."@en ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:IndividualCriminalRiskPrediction a skos:Concept,
+        euaia:ProhibitedPractice ;
+    rdfs:label "Individual criminal offence risk assessment or prediction"@en ;
+    rdfs:comment "AI assessment or prediction of risk of a natural person committing a criminal offence, subject to Article 5 scope."@en ;
+    skos:prefLabel "Individual criminal offence risk assessment or prediction"@en ;
+    euaia:articleReference "Article 5" ;
+    euaia:hasRiskCategory euaia:UnacceptableRisk ;
+    euaia:prohibitedBy euaia:Article5 ;
+    euaia:refersToArticle euaia:Article5 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:InformNaturalPersonsObligation a odrl:Duty,
+        euaia:Obligation ;
+    rdfs:label "Inform natural persons obligation"@en ;
+    rdfs:comment "Deployers of certain Annex III high-risk systems that make or assist decisions about natural persons must inform them that they are subject to the use of the system."@en ;
+    euaia:articleReference "Article 26" ;
+    euaia:imposedOnActor euaia:DeployerRole ;
+    euaia:refersToArticle euaia:Article26 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:JudicialDecisionSupportSystem a euaia:HighRiskAISystem ;
+    rdfs:label "Judicial decision support system"@en ;
+    rdfs:comment "AI system assisting judicial authorities in researching, interpreting, or applying facts and law."@en ;
+    euaia:articleReference "Article 6; Annex III" ;
+    euaia:hasHighRiskArea euaia:JusticeDemocraticProcessesArea ;
+    euaia:hasRiskCategory euaia:HighRisk ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:subjectToObligation euaia:AccuracyRobustnessCybersecurityObligation,
+        euaia:DataGovernanceObligation,
+        euaia:HumanOversightObligation,
+        euaia:LoggingRecordKeepingObligation,
+        euaia:RiskManagementObligation,
+        euaia:TechnicalDocumentationObligation,
+        euaia:TransparencyInformationObligation ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:LawEnforcementVictimRiskAssessmentSystem a euaia:HighRiskAISystem ;
+    rdfs:label "Law-enforcement victim risk assessment system"@en ;
+    rdfs:comment "AI system used to assess risk of a person becoming a victim of criminal offences."@en ;
+    euaia:articleReference "Article 6; Annex III" ;
+    euaia:hasHighRiskArea euaia:LawEnforcementArea ;
+    euaia:hasRiskCategory euaia:HighRisk ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:subjectToObligation euaia:AccuracyRobustnessCybersecurityObligation,
+        euaia:DataGovernanceObligation,
+        euaia:HumanOversightObligation,
+        euaia:LoggingRecordKeepingObligation,
+        euaia:RiskManagementObligation,
+        euaia:TechnicalDocumentationObligation,
+        euaia:TransparencyInformationObligation ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:LimitedRisk a skos:Concept,
+        euaia:RiskCategory ;
+    rdfs:label "Limited risk"@en ;
+    rdfs:comment "AI systems subject mainly to transparency requirements."@en ;
+    skos:inScheme euaia:RiskCategoryScheme ;
+    skos:prefLabel "Limited risk"@en ;
+    euaia:articleReference "Article 50" ;
+    euaia:refersToArticle euaia:Article5,
+        euaia:Article50 ;
+    euaia:sourceURI "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"^^xsd:anyURI .
+
+euaia:MarketSurveillanceAuthorityRole a euaia:MarketSurveillanceAuthority ;
+    rdfs:label "Market surveillance authority"@en ;
+    rdfs:comment "National authority responsible for market surveillance and enforcement."@en ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:MigrationRiskAssessmentSystem a euaia:HighRiskAISystem ;
+    rdfs:label "Migration or border risk assessment system"@en ;
+    rdfs:comment "AI system used to assess security, irregular migration, or health risk in migration or border contexts."@en ;
+    euaia:articleReference "Article 6; Annex III" ;
+    euaia:hasHighRiskArea euaia:MigrationAsylumBorderControlArea ;
+    euaia:hasRiskCategory euaia:HighRisk ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:subjectToObligation euaia:AccuracyRobustnessCybersecurityObligation,
+        euaia:DataGovernanceObligation,
+        euaia:HumanOversightObligation,
+        euaia:LoggingRecordKeepingObligation,
+        euaia:RiskManagementObligation,
+        euaia:TechnicalDocumentationObligation,
+        euaia:TransparencyInformationObligation ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:MinimalOrNoRisk a skos:Concept,
+        euaia:RiskCategory ;
+    rdfs:label "Minimal or no risk"@en ;
+    rdfs:comment "AI systems for which the Act does not introduce specific rules in this proof-of-concept scope."@en ;
+    skos:inScheme euaia:RiskCategoryScheme ;
+    skos:prefLabel "Minimal or no risk"@en ;
+    euaia:articleReference "European Commission risk-based approach" ;
+    euaia:sourceURI "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"^^xsd:anyURI .
+
+euaia:NotifiedBodyRole a euaia:NotifiedBody ;
+    rdfs:label "Notified body"@en ;
+    rdfs:comment "Conformity assessment body notified under the AI Act."@en ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:PostMarketMonitoringObligation a odrl:Duty,
+        euaia:Obligation ;
+    rdfs:label "Post-market monitoring obligation"@en ;
+    rdfs:comment "Providers must set up and maintain post-market monitoring for high-risk AI systems."@en ;
+    euaia:articleReference "Article 72" ;
+    euaia:imposedOnActor euaia:ProviderRole ;
+    euaia:refersToArticle euaia:Article72 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:ProductManufacturerRole a euaia:ProductManufacturer ;
+    rdfs:label "Product manufacturer"@en ;
+    rdfs:comment "Product manufacturer role for products incorporating high-risk AI systems."@en ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Prohibition a owl:Class ;
+    rdfs:label "Prohibition"@en ;
+    rdfs:comment "A prohibition imposed by the AI Act."@en ;
+    rdfs:subClassOf odrl:Prohibition,
+        euaia:AIActEntity .
+
+euaia:ProtectedCharacteristicBiometricCategorisation a skos:Concept,
+        euaia:ProhibitedPractice ;
+    rdfs:label "Biometric categorisation of protected characteristics"@en ;
+    rdfs:comment "Biometric categorisation to deduce or infer sensitive or protected characteristics."@en ;
+    skos:prefLabel "Biometric categorisation of protected characteristics"@en ;
+    euaia:articleReference "Article 5" ;
+    euaia:hasRiskCategory euaia:UnacceptableRisk ;
+    euaia:prohibitedBy euaia:Article5 ;
+    euaia:refersToArticle euaia:Article5 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:ProviderHighRiskComplianceObligation a odrl:Duty,
+        euaia:Obligation ;
+    rdfs:label "Provider high-risk compliance obligation"@en ;
+    rdfs:comment "Providers of high-risk AI systems must ensure compliance with requirements and related provider obligations."@en ;
+    euaia:articleReference "Article 16" ;
+    euaia:imposedOnActor euaia:ProviderRole ;
+    euaia:refersToArticle euaia:Article16 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:PublicBenefitsEligibilitySystem a euaia:HighRiskAISystem ;
+    rdfs:label "Public benefits eligibility system"@en ;
+    rdfs:comment "AI system used by or for public authorities to evaluate eligibility for essential public benefits or services."@en ;
+    euaia:articleReference "Article 6; Annex III" ;
+    euaia:hasHighRiskArea euaia:EssentialServicesArea ;
+    euaia:hasRiskCategory euaia:HighRisk ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:subjectToObligation euaia:AccuracyRobustnessCybersecurityObligation,
+        euaia:DataGovernanceObligation,
+        euaia:HumanOversightObligation,
+        euaia:LoggingRecordKeepingObligation,
+        euaia:RiskManagementObligation,
+        euaia:TechnicalDocumentationObligation,
+        euaia:TransparencyInformationObligation ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:QualityManagementObligation a odrl:Duty,
+        euaia:Obligation ;
+    rdfs:label "Quality management system obligation"@en ;
+    rdfs:comment "Providers must put a quality management system in place for high-risk AI systems."@en ;
+    euaia:articleReference "Article 17" ;
+    euaia:imposedOnActor euaia:ProviderRole ;
+    euaia:refersToArticle euaia:Article17 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:RealTimeRemoteBiometricIdentificationLawEnforcement a skos:Concept,
+        euaia:ProhibitedPractice ;
+    rdfs:label "Real-time remote biometric identification for law enforcement"@en ;
+    rdfs:comment "Real-time remote biometric identification in publicly accessible spaces for law enforcement, subject to exceptions."@en ;
+    skos:prefLabel "Real-time remote biometric identification for law enforcement"@en ;
+    euaia:articleReference "Article 5" ;
+    euaia:hasRiskCategory euaia:UnacceptableRisk ;
+    euaia:prohibitedBy euaia:Article5 ;
+    euaia:refersToArticle euaia:Article5 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:RecruitmentSelectionSystem a euaia:HighRiskAISystem ;
+    rdfs:label "Recruitment or candidate evaluation system"@en ;
+    rdfs:comment "AI system for job advertising, application filtering, or candidate evaluation."@en ;
+    euaia:articleReference "Article 6; Annex III" ;
+    euaia:hasHighRiskArea euaia:EmploymentWorkersManagementArea ;
+    euaia:hasRiskCategory euaia:HighRisk ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:subjectToObligation euaia:AccuracyRobustnessCybersecurityObligation,
+        euaia:DataGovernanceObligation,
+        euaia:HumanOversightObligation,
+        euaia:LoggingRecordKeepingObligation,
+        euaia:RiskManagementObligation,
+        euaia:TechnicalDocumentationObligation,
+        euaia:TransparencyInformationObligation ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:RegistrationObligation a odrl:Duty,
+        euaia:Obligation ;
+    rdfs:label "Registration obligation"@en ;
+    rdfs:comment "Certain high-risk AI systems and uses must be registered in the EU database."@en ;
+    euaia:articleReference "Article 49" ;
+    euaia:imposedOnActor euaia:DeployerRole,
+        euaia:ProviderRole ;
+    euaia:refersToArticle euaia:Article49,
+        euaia:Article71 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:RemoteBiometricIdentificationSystem a euaia:HighRiskAISystem ;
+    rdfs:label "Remote biometric identification system"@en ;
+    rdfs:comment "High-risk AI system in Annex III point 1(a)."@en ;
+    euaia:articleReference "Article 6; Annex III" ;
+    euaia:hasHighRiskArea euaia:BiometricsArea ;
+    euaia:hasRiskCategory euaia:HighRisk ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:subjectToObligation euaia:AccuracyRobustnessCybersecurityObligation,
+        euaia:DataGovernanceObligation,
+        euaia:HumanOversightObligation,
+        euaia:LoggingRecordKeepingObligation,
+        euaia:RiskManagementObligation,
+        euaia:TechnicalDocumentationObligation,
+        euaia:TransparencyInformationObligation ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:SeriousIncidentReportingObligation a odrl:Duty,
+        euaia:Obligation ;
+    rdfs:label "Serious incident reporting obligation"@en ;
+    rdfs:comment "Providers must report serious incidents according to the Act."@en ;
+    euaia:articleReference "Article 73" ;
+    euaia:imposedOnActor euaia:ProviderRole ;
+    euaia:refersToArticle euaia:Article73 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:SocialScoring a skos:Concept,
+        euaia:ProhibitedPractice ;
+    rdfs:label "Social scoring"@en ;
+    rdfs:comment "AI-based social scoring leading to detrimental or unfavourable treatment."@en ;
+    skos:prefLabel "Social scoring"@en ;
+    euaia:articleReference "Article 5" ;
+    euaia:hasRiskCategory euaia:UnacceptableRisk ;
+    euaia:prohibitedBy euaia:Article5 ;
+    euaia:refersToArticle euaia:Article5 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:WorkPerformanceMonitoringSystem a euaia:HighRiskAISystem ;
+    rdfs:label "Worker performance monitoring system"@en ;
+    rdfs:comment "AI system for monitoring or evaluating workers performance and behaviour."@en ;
+    euaia:articleReference "Article 6; Annex III" ;
+    euaia:hasHighRiskArea euaia:EmploymentWorkersManagementArea ;
+    euaia:hasRiskCategory euaia:HighRisk ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:subjectToObligation euaia:AccuracyRobustnessCybersecurityObligation,
+        euaia:DataGovernanceObligation,
+        euaia:HumanOversightObligation,
+        euaia:LoggingRecordKeepingObligation,
+        euaia:RiskManagementObligation,
+        euaia:TechnicalDocumentationObligation,
+        euaia:TransparencyInformationObligation ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:articleReference a owl:DatatypeProperty ;
+    rdfs:label "article reference"@en ;
+    rdfs:comment "Human-readable article or annex reference, such as Article 9 or Annex III."@en ;
+    rdfs:domain euaia:AIActEntity ;
+    rdfs:range xsd:string .
+
+euaia:hasHighRiskArea a owl:ObjectProperty ;
+    rdfs:label "has high-risk area"@en ;
+    rdfs:comment "Links a high-risk AI system to an Annex III area."@en ;
+    rdfs:domain euaia:HighRiskAISystem ;
+    rdfs:range euaia:HighRiskArea .
+
+euaia:hasRequirement a owl:ObjectProperty ;
+    rdfs:label "has requirement"@en ;
+    rdfs:comment "Links a high-risk system to a requirement."@en ;
+    rdfs:domain euaia:HighRiskAISystem ;
+    rdfs:range euaia:Requirement .
+
+euaia:hasRiskCategory a owl:ObjectProperty ;
+    rdfs:label "has risk category"@en ;
+    rdfs:comment "Links an AI system, use case, or practice to a risk category."@en ;
+    rdfs:domain euaia:AIActEntity ;
+    rdfs:range euaia:RiskCategory .
+
+euaia:hasValidationEvidence a owl:ObjectProperty ;
+    rdfs:label "has validation evidence"@en ;
+    rdfs:comment "Links the ontology to validation evidence."@en ;
+    rdfs:domain euaia:AIActEntity ;
+    rdfs:range euaia:ValidationEvidence .
+
+euaia:imposedOnActor a owl:ObjectProperty ;
+    rdfs:label "imposed on actor"@en ;
+    rdfs:comment "Links an obligation to the actor role responsible for it."@en ;
+    rdfs:domain euaia:Obligation ;
+    rdfs:range euaia:Actor .
+
+euaia:modelScopeNote a owl:DatatypeProperty ;
+    rdfs:label "model scope note"@en ;
+    rdfs:comment "Short note explaining how the concept was scoped in this proof of concept."@en ;
+    rdfs:domain euaia:AIActEntity ;
+    rdfs:range xsd:string .
+
+euaia:prohibitedBy a owl:ObjectProperty ;
+    rdfs:label "prohibited by"@en ;
+    rdfs:comment "Links a prohibited practice to the article that prohibits it."@en ;
+    rdfs:domain euaia:ProhibitedPractice ;
+    rdfs:range euaia:Article .
+
+euaia:refersToArticle a owl:ObjectProperty ;
+    rdfs:label "refers to article"@en ;
+    rdfs:comment "Links a modelled concept to a legal article reference."@en ;
+    rdfs:domain euaia:AIActEntity ;
+    rdfs:range euaia:Article .
+
+euaia:requiresActor a owl:ObjectProperty ;
+    rdfs:label "requires actor"@en ;
+    rdfs:comment "Links an obligation to a required responsible actor."@en ;
+    rdfs:domain euaia:Obligation ;
+    rdfs:range euaia:Actor .
+
+euaia:sourceText a owl:DatatypeProperty ;
+    rdfs:label "source text"@en ;
+    rdfs:comment "Short human-readable source note used during modelling."@en ;
+    rdfs:domain euaia:AIActEntity ;
+    rdfs:range xsd:string .
+
+euaia:sourceURI a owl:DatatypeProperty ;
+    rdfs:label "source URI"@en ;
+    rdfs:comment "Official source URI used for traceability."@en ;
+    rdfs:domain euaia:AIActEntity ;
+    rdfs:range xsd:anyURI .
+
+euaia:subjectToObligation a owl:ObjectProperty ;
+    rdfs:label "subject to obligation"@en ;
+    rdfs:comment "Links a system, use case, or actor to an applicable obligation."@en ;
+    rdfs:domain euaia:AIActEntity ;
+    rdfs:range euaia:Obligation .
+
+euaia:supportedByAnnex a owl:ObjectProperty ;
+    rdfs:label "supported by annex"@en ;
+    rdfs:comment "Links a concept to an annex reference."@en ;
+    rdfs:domain euaia:AIActEntity ;
+    rdfs:range euaia:Annex .
+
+euaia:AIOffice a owl:Class ;
+    rdfs:label "AI Office"@en ;
+    rdfs:comment "European Commission function supporting implementation, monitoring, supervision, and governance."@en ;
+    rdfs:subClassOf euaia:Authority .
+
+euaia:AIUseCase a owl:Class ;
+    rdfs:label "AI use case"@en ;
+    rdfs:comment "A concrete use or application context for an AI system."@en ;
+    rdfs:subClassOf euaia:RegulatedItem .
+
+euaia:Article10 a euaia:Article ;
+    rdfs:label "Article 10"@en ;
+    rdfs:comment "Data and data governance for high-risk AI systems."@en ;
+    euaia:articleReference "Article 10" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article11 a euaia:Article ;
+    rdfs:label "Article 11"@en ;
+    rdfs:comment "Technical documentation for high-risk AI systems."@en ;
+    euaia:articleReference "Article 11" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article12 a euaia:Article ;
+    rdfs:label "Article 12"@en ;
+    rdfs:comment "Record-keeping and logging for high-risk AI systems."@en ;
+    euaia:articleReference "Article 12" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article13 a euaia:Article ;
+    rdfs:label "Article 13"@en ;
+    rdfs:comment "Transparency and provision of information to deployers."@en ;
+    euaia:articleReference "Article 13" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article14 a euaia:Article ;
+    rdfs:label "Article 14"@en ;
+    rdfs:comment "Human oversight."@en ;
+    euaia:articleReference "Article 14" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article15 a euaia:Article ;
+    rdfs:label "Article 15"@en ;
+    rdfs:comment "Accuracy, robustness and cybersecurity."@en ;
+    euaia:articleReference "Article 15" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article16 a euaia:Article ;
+    rdfs:label "Article 16"@en ;
+    rdfs:comment "Obligations of providers of high-risk AI systems."@en ;
+    euaia:articleReference "Article 16" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article17 a euaia:Article ;
+    rdfs:label "Article 17"@en ;
+    rdfs:comment "Quality management system."@en ;
+    euaia:articleReference "Article 17" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article18 a euaia:Article ;
+    rdfs:label "Article 18"@en ;
+    rdfs:comment "Documentation keeping."@en ;
+    euaia:articleReference "Article 18" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article27 a euaia:Article ;
+    rdfs:label "Article 27"@en ;
+    rdfs:comment "Fundamental rights impact assessment for high-risk AI systems."@en ;
+    euaia:articleReference "Article 27" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article4 a euaia:Article ;
+    rdfs:label "Article 4"@en ;
+    rdfs:comment "AI literacy obligations."@en ;
+    euaia:articleReference "Article 4" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article49 a euaia:Article ;
+    rdfs:label "Article 49"@en ;
+    rdfs:comment "Registration of high-risk AI systems."@en ;
+    euaia:articleReference "Article 49" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article50 a euaia:Article ;
+    rdfs:label "Article 50"@en ;
+    rdfs:comment "Transparency obligations for certain AI systems."@en ;
+    euaia:articleReference "Article 50" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article71 a euaia:Article ;
+    rdfs:label "Article 71"@en ;
+    rdfs:comment "EU database for high-risk AI systems."@en ;
+    euaia:articleReference "Article 71" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article72 a euaia:Article ;
+    rdfs:label "Article 72"@en ;
+    rdfs:comment "Post-market monitoring by providers."@en ;
+    euaia:articleReference "Article 72" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article73 a euaia:Article ;
+    rdfs:label "Article 73"@en ;
+    rdfs:comment "Reporting of serious incidents."@en ;
+    euaia:articleReference "Article 73" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article9 a euaia:Article ;
+    rdfs:label "Article 9"@en ;
+    rdfs:comment "Risk management system for high-risk AI systems."@en ;
+    euaia:articleReference "Article 9" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:AuthorisedRepresentative a owl:Class ;
+    rdfs:label "Authorised representative"@en ;
+    rdfs:comment "EU-established person or entity mandated to act for a provider."@en ;
+    rdfs:subClassOf euaia:Actor .
+
+euaia:CriticalInfrastructureArea a skos:Concept,
+        euaia:HighRiskArea ;
+    rdfs:label "Critical infrastructure"@en ;
+    rdfs:comment "Annex III area covering safety components in critical digital infrastructure, road traffic, water, gas, heating, or electricity."@en ;
+    skos:prefLabel "Critical infrastructure"@en ;
+    euaia:articleReference "Annex III" ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:Deployer a owl:Class ;
+    rdfs:label "Deployer"@en ;
+    rdfs:comment "Actor using an AI system under its authority, except personal non-professional use."@en ;
+    rdfs:subClassOf euaia:Actor .
+
+euaia:Distributor a owl:Class ;
+    rdfs:label "Distributor"@en ;
+    rdfs:comment "Actor in the supply chain that makes an AI system available on the Union market."@en ;
+    rdfs:subClassOf euaia:Actor .
+
+euaia:EducationVocationalTrainingArea a skos:Concept,
+        euaia:HighRiskArea ;
+    rdfs:label "Education and vocational training"@en ;
+    rdfs:comment "Annex III area covering access/admission, evaluation of learning outcomes, educational level assessment, and test monitoring."@en ;
+    skos:prefLabel "Education and vocational training"@en ;
+    euaia:articleReference "Annex III" ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:EuropeanAIBoard a owl:Class ;
+    rdfs:label "European Artificial Intelligence Board"@en ;
+    rdfs:comment "Board assisting the Commission and Member States with consistent application."@en ;
+    rdfs:subClassOf euaia:Authority .
+
+euaia:Importer a owl:Class ;
+    rdfs:label "Importer"@en ;
+    rdfs:comment "Actor that places on the market an AI system bearing the name or trademark of a non-EU provider."@en ;
+    rdfs:subClassOf euaia:Actor .
+
+euaia:LawEnforcementArea a skos:Concept,
+        euaia:HighRiskArea ;
+    rdfs:label "Law enforcement"@en ;
+    rdfs:comment "Annex III area covering specified law-enforcement AI uses where permitted by law."@en ;
+    skos:prefLabel "Law enforcement"@en ;
+    euaia:articleReference "Annex III" ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:MarketSurveillanceAuthority a owl:Class ;
+    rdfs:label "Market surveillance authority"@en ;
+    rdfs:comment "Authority responsible for market surveillance and enforcement."@en ;
+    rdfs:subClassOf euaia:NationalCompetentAuthority .
+
+euaia:MigrationAsylumBorderControlArea a skos:Concept,
+        euaia:HighRiskArea ;
+    rdfs:label "Migration, asylum and border control management"@en ;
+    rdfs:comment "Annex III area covering risk assessment, asylum/visa/residence assistance, and detection or identification in border contexts."@en ;
+    skos:prefLabel "Migration, asylum and border control management"@en ;
+    euaia:articleReference "Annex III" ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:NationalCompetentAuthority a owl:Class ;
+    rdfs:label "National competent authority"@en ;
+    rdfs:comment "National notifying authority or market surveillance authority."@en ;
+    rdfs:subClassOf euaia:Authority .
+
+euaia:NotifiedBody a owl:Class ;
+    rdfs:label "Notified body"@en ;
+    rdfs:comment "Conformity assessment body notified under the AI Act."@en ;
+    rdfs:subClassOf euaia:Authority .
+
+euaia:ProductManufacturer a owl:Class ;
+    rdfs:label "Product manufacturer"@en ;
+    rdfs:comment "Manufacturer of a product incorporating a high-risk AI system."@en ;
+    rdfs:subClassOf euaia:Actor .
+
+euaia:Provider a owl:Class ;
+    rdfs:label "Provider"@en ;
+    rdfs:comment "Actor that develops or places an AI system or model on the market or puts it into service."@en ;
+    rdfs:subClassOf euaia:Actor .
+
+euaia:RDFSyntaxValidation a euaia:ValidationEvidence ;
+    rdfs:label "RDF syntax validation"@en ;
+    rdfs:comment "The ontology was parsed with rdflib as part of the package generation process."@en .
+
+euaia:Requirement a owl:Class ;
+    rdfs:label "Requirement"@en ;
+    rdfs:comment "A system-level requirement for high-risk AI systems."@en ;
+    rdfs:subClassOf euaia:AIActEntity .
+
+euaia:AISystem a owl:Class ;
+    rdfs:label "AI system"@en ;
+    rdfs:comment "An AI system or system-like use case covered by the AI Act."@en ;
+    rdfs:subClassOf euaia:RegulatedItem .
+
+euaia:BiometricsArea a skos:Concept,
+        euaia:HighRiskArea ;
+    rdfs:label "Biometrics"@en ;
+    rdfs:comment "Annex III area covering remote biometric identification, biometric categorisation, and emotion recognition."@en ;
+    skos:prefLabel "Biometrics"@en ;
+    euaia:articleReference "Annex III" ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:EmploymentWorkersManagementArea a skos:Concept,
+        euaia:HighRiskArea ;
+    rdfs:label "Employment, workers management and access to self-employment"@en ;
+    rdfs:comment "Annex III area covering recruitment, selection, work-related decisions, allocation of tasks, and performance monitoring."@en ;
+    skos:prefLabel "Employment, workers management and access to self-employment"@en ;
+    euaia:articleReference "Annex III" ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:JusticeDemocraticProcessesArea a skos:Concept,
+        euaia:HighRiskArea ;
+    rdfs:label "Administration of justice and democratic processes"@en ;
+    rdfs:comment "Annex III area covering judicial assistance and influencing elections or referenda."@en ;
+    skos:prefLabel "Administration of justice and democratic processes"@en ;
+    euaia:articleReference "Annex III" ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:RegulatedItem a owl:Class ;
+    rdfs:label "Regulated item"@en ;
+    rdfs:comment "Any AI system, use case, practice, or requirement regulated in the model."@en ;
+    rdfs:subClassOf euaia:AIActEntity .
+
+euaia:ValidationEvidence a owl:Class ;
+    rdfs:label "Validation evidence"@en ;
+    rdfs:comment "Evidence produced during syntax, query, or reasoner validation."@en ;
+    rdfs:subClassOf euaia:AIActEntity .
+
+euaia:Annex a owl:Class ;
+    rdfs:label "Annex"@en ;
+    rdfs:comment "An annex reference in Regulation (EU) 2024/1689."@en ;
+    rdfs:subClassOf euaia:AIActEntity .
+
+euaia:EssentialServicesArea a skos:Concept,
+        euaia:HighRiskArea ;
+    rdfs:label "Essential private and public services"@en ;
+    rdfs:comment "Annex III area covering public benefits, creditworthiness, life/health insurance, emergency dispatch, and triage."@en ;
+    skos:prefLabel "Essential private and public services"@en ;
+    euaia:articleReference "Annex III" ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:Article26 a euaia:Article ;
+    rdfs:label "Article 26"@en ;
+    rdfs:comment "Obligations of deployers of high-risk AI systems."@en ;
+    euaia:articleReference "Article 26" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Authority a owl:Class ;
+    rdfs:label "Authority"@en ;
+    rdfs:comment "A public body or institution with supervisory, conformity, or enforcement tasks."@en ;
+    rdfs:subClassOf euaia:Actor .
+
+euaia:RiskCategoryScheme a skos:ConceptScheme ;
+    rdfs:label "EU AI Act risk category scheme"@en ;
+    rdfs:comment "Controlled concept scheme for risk categories used in the proof-of-concept model."@en .
+
+euaia:CompetencyQuestion a owl:Class ;
+    rdfs:label "Competency question"@en ;
+    rdfs:comment "A natural-language question the ontology should be able to answer."@en ;
+    rdfs:subClassOf euaia:AIActEntity .
+
+euaia:RiskCategory a owl:Class ;
+    rdfs:label "Risk category"@en ;
+    rdfs:comment "A risk level used to classify AI systems and practices."@en ;
+    rdfs:subClassOf euaia:AIActEntity .
+
+euaia:DeployerRole a euaia:Deployer ;
+    rdfs:label "Deployer"@en ;
+    rdfs:comment "Deployer role in the AI Act."@en ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:UnacceptableRisk a skos:Concept,
+        euaia:RiskCategory ;
+    rdfs:label "Unacceptable risk"@en ;
+    rdfs:comment "AI practices that are banned because they create a clear threat to safety, livelihoods, or rights."@en ;
+    skos:inScheme euaia:RiskCategoryScheme ;
+    skos:prefLabel "Unacceptable risk"@en ;
+    euaia:articleReference "Article 5" ;
+    euaia:refersToArticle euaia:Article5 ;
+    euaia:sourceURI "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"^^xsd:anyURI .
+
+euaia:Actor a owl:Class ;
+    rdfs:label "Actor"@en ;
+    rdfs:comment "A party with a role, duty, or supervisory function under the AI Act."@en ;
+    rdfs:subClassOf euaia:AIActEntity .
+
+euaia:HighRiskArea a owl:Class ;
+    rdfs:label "High-risk area"@en ;
+    rdfs:comment "An area of use listed in Annex III for high-risk AI systems."@en ;
+    rdfs:subClassOf euaia:AIActEntity .
+
+euaia:ProhibitedPractice a owl:Class ;
+    rdfs:label "Prohibited practice"@en ;
+    rdfs:comment "An AI practice considered unacceptable risk and prohibited under Article 5."@en ;
+    rdfs:subClassOf euaia:AIUseCase .
+
+euaia:AccuracyRobustnessCybersecurityObligation a odrl:Duty,
+        euaia:Obligation ;
+    rdfs:label "Accuracy, robustness and cybersecurity obligation"@en ;
+    rdfs:comment "High-risk AI systems must achieve appropriate accuracy, robustness, and cybersecurity throughout their lifecycle."@en ;
+    euaia:articleReference "Article 15" ;
+    euaia:imposedOnActor euaia:ProviderRole ;
+    euaia:refersToArticle euaia:Article15 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:DataGovernanceObligation a odrl:Duty,
+        euaia:Obligation ;
+    rdfs:label "Data and data governance obligation"@en ;
+    rdfs:comment "Training, validation, and testing datasets for high-risk systems must meet quality and governance criteria."@en ;
+    euaia:articleReference "Article 10" ;
+    euaia:imposedOnActor euaia:ProviderRole ;
+    euaia:refersToArticle euaia:Article10 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:HighRisk a skos:Concept,
+        euaia:RiskCategory ;
+    rdfs:label "High risk"@en ;
+    rdfs:comment "AI systems allowed only under strict requirements and obligations."@en ;
+    skos:inScheme euaia:RiskCategoryScheme ;
+    skos:prefLabel "High risk"@en ;
+    euaia:articleReference "Article 6; Annex III" ;
+    euaia:refersToArticle euaia:Article6 ;
+    euaia:sourceURI "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"^^xsd:anyURI ;
+    euaia:supportedByAnnex euaia:AnnexIII .
+
+euaia:HumanOversightObligation a odrl:Duty,
+        euaia:Obligation ;
+    rdfs:label "Human oversight obligation"@en ;
+    rdfs:comment "High-risk AI systems must be designed and used so they can be effectively overseen by natural persons."@en ;
+    euaia:articleReference "Article 14" ;
+    euaia:imposedOnActor euaia:DeployerRole,
+        euaia:ProviderRole ;
+    euaia:refersToArticle euaia:Article14 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:LoggingRecordKeepingObligation a odrl:Duty,
+        euaia:Obligation ;
+    rdfs:label "Record-keeping and logging obligation"@en ;
+    rdfs:comment "High-risk AI systems must technically allow automatic recording of events/logs over the lifetime of the system."@en ;
+    euaia:articleReference "Article 12" ;
+    euaia:imposedOnActor euaia:ProviderRole ;
+    euaia:refersToArticle euaia:Article12 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:RiskManagementObligation a odrl:Duty,
+        euaia:Obligation ;
+    rdfs:label "Risk management obligation"@en ;
+    rdfs:comment "A risk management system must be established, implemented, documented, maintained, and updated for high-risk AI systems."@en ;
+    euaia:articleReference "Article 9" ;
+    euaia:imposedOnActor euaia:ProviderRole ;
+    euaia:refersToArticle euaia:Article9 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:TechnicalDocumentationObligation a odrl:Duty,
+        euaia:Obligation ;
+    rdfs:label "Technical documentation obligation"@en ;
+    rdfs:comment "Technical documentation must be drawn up before a high-risk system is placed on the market or put into service and kept up to date."@en ;
+    euaia:articleReference "Article 11" ;
+    euaia:imposedOnActor euaia:ProviderRole ;
+    euaia:refersToArticle euaia:Article11 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:TransparencyInformationObligation a odrl:Duty,
+        euaia:Obligation ;
+    rdfs:label "Transparency and information obligation"@en ;
+    rdfs:comment "High-risk AI systems must be sufficiently transparent and accompanied by clear instructions for use for deployers."@en ;
+    euaia:articleReference "Article 13" ;
+    euaia:imposedOnActor euaia:ProviderRole ;
+    euaia:refersToArticle euaia:Article13 ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:ProviderRole a euaia:Provider ;
+    rdfs:label "Provider"@en ;
+    rdfs:comment "Provider role in the AI Act."@en ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:HighRiskAISystem a owl:Class ;
+    rdfs:label "High-risk AI system"@en ;
+    rdfs:comment "An AI system classified as high-risk under Article 6 and Annex III."@en ;
+    rdfs:subClassOf euaia:AISystem .
+
+euaia:Article5 a euaia:Article ;
+    rdfs:label "Article 5"@en ;
+    rdfs:comment "Prohibited AI practices."@en ;
+    euaia:articleReference "Article 5" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:AIActEntity a owl:Class ;
+    rdfs:label "AI Act entity"@en ;
+    rdfs:comment "Top-level class for concepts represented from the EU AI Act."@en .
+
+euaia:AnnexIII a euaia:Annex ;
+    rdfs:label "Annex III"@en ;
+    rdfs:comment "High-risk AI systems referred to in Article 6(2)."@en ;
+    euaia:articleReference "Annex III" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Article6 a euaia:Article ;
+    rdfs:label "Article 6"@en ;
+    rdfs:comment "Classification rules for high-risk AI systems."@en ;
+    euaia:articleReference "Article 6" ;
+    euaia:sourceURI "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"^^xsd:anyURI .
+
+euaia:Obligation a owl:Class ;
+    rdfs:label "Obligation"@en ;
+    rdfs:comment "A duty imposed by the AI Act on an actor or a regulated item."@en ;
+    rdfs:subClassOf odrl:Duty,
+        euaia:AIActEntity .
+
+euaia:Article a owl:Class ;
+    rdfs:label "Article"@en ;
+    rdfs:comment "An article reference in Regulation (EU) 2024/1689."@en ;
+    rdfs:subClassOf euaia:AIActEntity .
+
